@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Furniture Shop</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="bg-indigo-100 text-gray-900 font-sans">
+    <header class="bg-indigo-700 text-white shadow p-4">
+      <div class="container mx-auto flex justify-between items-center">
+        <h1 class="text-2xl font-bold">FurnitureShop</h1>
+          <nav class="space-x-4">
+        <a href="#Home" class="hover:text-indigo-300">Home</a>
+        <a href="#products" class="hover:text-indigo-300">Products</a>
+        <a href="#reviews" class="hover:text-indigo-300">Reviews</a>
+        <a href="#cart" class="hover:text-indigo-300">Cart</a>
+         <a href="#about" class="hover:text-indigo-300">About Us</a>
+         <a href="#contact" class="hover:text-indigo-300">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+
+    <!-- Carousel Section -->
+    <div id="controls-carousel" class="relative w-full" data-carousel="static">
+      <div class="relative h-[500px] overflow-hidden rounded-lg md:h-[600px]">
+        <!-- Banners (6 total) -->
+        <div
+          class="carousel-item absolute inset-0 w-full h-full"
+          data-carousel-item
+         >
+          <div class="grid lg:grid-cols-2 bg-indigo-200 h-full">
+            <div class="p-20">
+              <h2 class="text-2xl font-bold uppercase text-gray-700">
+                Pro.Beyond
+              </h2>
+              <h1 class="text-6xl font-bold uppercase text-gray-700">
+                Cream Sofa
+              </h1>
+              <p class="pt-8 text-2xl">Creating Furniture Dreams Come True</p>
+
+            </div>
+            <div class="flex justify-center items-center p-8">
+              <img
+                src="furniture pic/creamsofa.jpg"
+                alt="Cream Sofa"
+                class="h-[500px] mx-auto p-4"
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="carousel-item hidden absolute inset-0 w-full h-full"
+          data-carousel-item
+        >
+          <div class="grid lg:grid-cols-2 bg-indigo-200 h-full">
+            <div class="p-20">
+              <h2 class="text-2xl font-bold uppercase text-gray-700">
+                Pro.Beyond
+              </h2>
+              <h1 class="text-6xl font-bold uppercase text-gray-700">Almary</h1>
+              <p class="pt-8 text-2xl">Discover Comfort, Discover Home</p>
+            </div>
+            <div class="flex justify-center items-center p-8">
+              <img
+                src="furniture pic/Almary.jpg"
+                alt="Almary"
+                class="h-[500px] mx-auto p-4"
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="carousel-item hidden absolute inset-0 w-full h-full"
+          data-carousel-item
+        >
+          <div class="grid lg:grid-cols-2 bg-indigo-200 h-full">
+            <div class="p-20">
+              <h2 class="text-2xl font-bold uppercase text-gray-700">
+                Pro.Beyond
+              </h2>
+              <h1 class="text-6xl font-bold uppercase text-gray-700">
+                Modern Minimalist Dining Room
+              </h1>
+              <p class="pt-8 text-2xl">
+                Transform Your Space, Transform Your Life
+              </p>
+             
+            </div>
+            <div class="flex justify-center items-center p-8">
+              <img
+                src="furniture pic/dining room.jpg"
+                alt="Dining Room"
+                class="h-[550px] mx-auto p-4"
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="carousel-item hidden absolute inset-0 w-full h-full"
+          data-carousel-item
+        >
+          <div class="grid lg:grid-cols-2 bg-indigo-200 h-full">
+            <div class="p-20">
+              <h2 class="text-2xl font-bold uppercase text-gray-700">
+                Pro.Beyond
+              </h2>
+              <h1 class="text-6xl font-bold uppercase text-gray-700">
+                Stylish Chair
+              </h1>
+              <p class="pt-8 text-2xl">
+                Transform Your Space, Transform Your Life
+              </p>
+              
+            </div>
+            <div class="flex justify-center items-center p-8">
+              <img
+                src="furniture pic/chair.jpg"
+                alt="Chair"
+                class="h-[550px] mx-auto p-4"
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="carousel-item hidden absolute inset-0 w-full h-full"
+          data-carousel-item
+        >
+          <div class="grid lg:grid-cols-2 bg-indigo-200 h-full">
+            <div class="p-20">
+              <h2 class="text-2xl font-bold uppercase text-gray-700">
+                Pro.Beyond
+              </h2>
+              <h1 class="text-6xl font-bold uppercase text-gray-700">
+                Coffee Table
+              </h1>
+              <p class="pt-8 text-2xl">
+                Transform Your Space, Transform Your Life
+              </p>
+            </div>
+            <div class="flex justify-center items-center p-8">
+              <img
+                src="furniture pic/coffie-Table.jpg"
+                alt="Table"
+                class="h-[550px] mx-auto p-4"
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="carousel-item hidden absolute inset-0 w-full h-full"
+          data-carousel-item
+        >
+          <div class="grid lg:grid-cols-2 bg-indigo-200 h-full">
+            <div class="p-20">
+              <h2 class="text-2xl font-bold uppercase text-gray-700">
+                Pro.Beyond
+              </h2>
+              <h1 class="text-6xl font-bold uppercase text-gray-700">
+                Computer Desk
+              </h1>
+              <p class="pt-8 text-2xl">Discover Comfort, Discover Home</p>
+            </div>
+            <div class="flex justify-center items-center p-8">
+              <img
+                src="furniture pic/computer table.jpg"
+                alt="Computer Desk"
+                class="h-[600px] mx-auto p-4"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button id="prevBtn" class="carousel-control left">‹</button>
+      <button id="nextBtn" class="carousel-control right">›</button>
+    </div>
+
+    <!-- Product, Cart, and Review Sections -->
+    <section id="products" class="p-10">
+      <h2 class="text-3xl font-bold text-indigo-700 mb-6 text-center">
+        Our Products
+      </h2>
+      <div
+        id="product-list"
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+      ></div>
+    </section>
+
+    <section id="cart" class="bg-white p-8">
+      <h2 class="text-2xl font-bold mb-4 text-indigo-700">Your Cart</h2>
+      <ul id="cart-items" class="space-y-2"></ul>
+      <div class="mt-4">
+        <p>Subtotal: <span id="subtotal">0</span> Tk</p>
+        <p>Delivery Charge: <span id="delivery">500</span> Tk</p>
+        <p>Discount (10%): <span id="discount">0</span> Tk</p>
+        <p class="font-bold">Total: <span id="total">0</span> Tk</p>
+        <button
+         class="bg-green-950 p-2 text-white font-bold mt-8 rounded-2xl px-5">
+          Shop Now
+         </button>
+      </div>
+    </section>
+
+    <section id="reviews" class="bg-indigo-50 p-10">
+      <h2 class="text-3xl font-bold text-indigo-700 text-center mb-6">
+        Customer Reviews
+      </h2>
+
+      <!-- Review slider -->
+      <div id="review-slider" class="overflow-hidden w-full">
+        <div class="flex transition-transform duration-500" id="review-track">
+          <!-- Will be populated by JS -->
+        </div>
+      </div>
+
+      <!-- 👇 Review form goes here -->
+      <div class="mt-10 max-w-xl mx-auto text-left">
+        <h3 class="text-xl font-bold mb-2">Write a Review</h3>
+        <input
+          id="reviewer-name"
+          class="w-full p-2 border rounded mb-2"
+          type="text"
+          placeholder="Your name"
+        />
+        <textarea
+          id="review-text"
+          class="w-full p-2 border rounded mb-2"
+          rows="3"
+          placeholder="Your review"
+        ></textarea>
+        <select id="review-rating" class="w-full p-2 border rounded mb-2">
+          <option value="">Rating</option>
+          <option value="⭐️">⭐️</option>
+          <option value="⭐️⭐️">⭐️⭐️</option>
+          <option value="⭐️⭐️⭐️">⭐️⭐️⭐️</option>
+          <option value="⭐️⭐️⭐️⭐️">⭐️⭐️⭐️⭐️</option>
+          <option value="⭐️⭐️⭐️⭐️⭐️">⭐️⭐️⭐️⭐️⭐️</option>
+        </select>
+        <button
+          id="submit-review"
+          class="bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700"
+        >
+          Submit Review
+        </button>
+      </div>
+    </section>
+
+
+ 
+    <!-- Contact Section -->
+<section id="contact" class="bg-indigo-50 p-10">
+  <h2 class="text-3xl font-bold text-indigo-700 text-center mb-6">Contact Us</h2>
+  <div class="max-w-xl mx-auto bg-white p-6 rounded shadow text-gray-700">
+    <div class="space-y-4 text-lg">
+      <div>
+        <span class="font-semibold text-indigo-700">Location:</span>
+        <span>Bahaddarhat</span>
+      </div>
+      <div>
+        <span class="font-semibold text-indigo-700">Email:</span>
+        <span>mahi123@gmail.com</span>
+      </div>
+      <div>
+        <span class="font-semibold text-indigo-700">Mobile No:</span>
+        <span>017********</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- About Section -->
+<section id="about" class="bg-white p-10">
+  <h2 class="text-3xl font-bold text-indigo-700 text-center mb-6">About Us</h2>
+  <div class="grid md:grid-cols-2 gap-6">
+    <div class="bg-indigo-100 p-6 rounded shadow">
+      <h3 class="text-xl font-bold text-indigo-800">Momtashir Rahaman Mahi </h3>
+      <p class="text-gray-700 mt-2">Founder and Creative Director. Mahi  brings innovative designs and an eye for detail to every piece of furniture we create.</p>
+    </div>
+    <div class="bg-indigo-100 p-6 rounded shadow">
+      <h3 class="text-xl font-bold text-indigo-800">Mohi Uddin Maruf </h3>
+      <p class="text-gray-700 mt-2">Co-founder and Operations Manager. Maruf ensures that every product is made with quality and delivered with care.</p>
+    </div>
+  </div>
+</section>
+
+
+    <script src="script.js"></script>
+  </body>
+</html>

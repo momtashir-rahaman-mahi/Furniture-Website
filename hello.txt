@@ -1,0 +1,493 @@
+html
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Furniture Shop</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-indigo-100 text-gray-900 font-sans">
+    <header class="bg-indigo-700 text-white shadow p-4">
+      <div class="container mx-auto flex justify-between items-center">
+        <h1 class="text-2xl font-bold">FurnitureShop</h1>
+        <nav class="space-x-4">
+          <a href="#" class="hover:text-indigo-300">Home</a>
+          <a href="#products" class="hover:text-indigo-300">Products</a>
+          <a href="#reviews" class="hover:text-indigo-300">Reviews</a>
+          <a href="#cart" class="hover:text-indigo-300">Cart</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Carousel Section -->
+    <div id="controls-carousel" class="relative w-full" data-carousel="static">
+      <div class="relative h-[500px] overflow-hidden rounded-lg md:h-[600px]">
+        <!-- Banners (6 total) -->
+        <div
+          class="carousel-item absolute inset-0 w-full h-full"
+          data-carousel-item
+        >
+          <div class="grid lg:grid-cols-2 bg-indigo-200 h-full">
+            <div class="p-20">
+              <h2 class="text-2xl font-bold uppercase text-gray-700">
+                Pro.Beyond
+              </h2>
+              <h1 class="text-6xl font-bold uppercase text-gray-700">
+                Cream Sofa
+              </h1>
+              <p class="pt-8 text-2xl">Creating Furniture Dreams Come True</p>
+              <button
+                class="bg-green-950 p-2 text-white font-bold mt-8 rounded-2xl px-5"
+              >
+                Shop Now
+              </button>
+            </div>
+            <div class="flex justify-center items-center p-8">
+              <img
+                src="furniture pic/creamsofa.jpg"
+                alt="Cream Sofa"
+                class="h-[500px] mx-auto p-4"
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="carousel-item hidden absolute inset-0 w-full h-full"
+          data-carousel-item
+        >
+          <div class="grid lg:grid-cols-2 bg-indigo-200 h-full">
+            <div class="p-20">
+              <h2 class="text-2xl font-bold uppercase text-gray-700">
+                Pro.Beyond
+              </h2>
+              <h1 class="text-6xl font-bold uppercase text-gray-700">Almary</h1>
+              <p class="pt-8 text-2xl">Discover Comfort, Discover Home</p>
+              <button
+                class="bg-green-950 p-2 text-white font-bold mt-8 rounded-2xl px-5"
+              >
+                Shop Now
+              </button>
+            </div>
+            <div class="flex justify-center items-center p-8">
+              <img
+                src="furniture pic/Almary.jpg"
+                alt="Almary"
+                class="h-[500px] mx-auto p-4"
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="carousel-item hidden absolute inset-0 w-full h-full"
+          data-carousel-item
+        >
+          <div class="grid lg:grid-cols-2 bg-indigo-200 h-full">
+            <div class="p-20">
+              <h2 class="text-2xl font-bold uppercase text-gray-700">
+                Pro.Beyond
+              </h2>
+              <h1 class="text-6xl font-bold uppercase text-gray-700">
+                Modern Minimalist Dining Room
+              </h1>
+              <p class="pt-8 text-2xl">
+                Transform Your Space, Transform Your Life
+              </p>
+              <button
+                class="bg-green-950 p-2 text-white font-bold mt-8 rounded-2xl px-5"
+              >
+                Shop Now
+              </button>
+            </div>
+            <div class="flex justify-center items-center p-8">
+              <img
+                src="furniture pic/dining room.jpg"
+                alt="Dining Room"
+                class="h-[550px] mx-auto p-4"
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="carousel-item hidden absolute inset-0 w-full h-full"
+          data-carousel-item
+        >
+          <div class="grid lg:grid-cols-2 bg-indigo-200 h-full">
+            <div class="p-20">
+              <h2 class="text-2xl font-bold uppercase text-gray-700">
+                Pro.Beyond
+              </h2>
+              <h1 class="text-6xl font-bold uppercase text-gray-700">
+                Stylish Chair
+              </h1>
+              <p class="pt-8 text-2xl">
+                Transform Your Space, Transform Your Life
+              </p>
+              <button
+                class="bg-green-950 p-2 text-white font-bold mt-8 rounded-2xl px-5"
+              >
+                Shop Now
+              </button>
+            </div>
+            <div class="flex justify-center items-center p-8">
+              <img
+                src="furniture pic/chair.jpg"
+                alt="Chair"
+                class="h-[550px] mx-auto p-4"
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="carousel-item hidden absolute inset-0 w-full h-full"
+          data-carousel-item
+        >
+          <div class="grid lg:grid-cols-2 bg-indigo-200 h-full">
+            <div class="p-20">
+              <h2 class="text-2xl font-bold uppercase text-gray-700">
+                Pro.Beyond
+              </h2>
+              <h1 class="text-6xl font-bold uppercase text-gray-700">
+                Coffee Table
+              </h1>
+              <p class="pt-8 text-2xl">
+                Transform Your Space, Transform Your Life
+              </p>
+              <button
+                class="bg-green-950 p-2 text-white font-bold mt-8 rounded-2xl px-5"
+              >
+                Shop Now
+              </button>
+            </div>
+            <div class="flex justify-center items-center p-8">
+              <img
+                src="furniture pic/coffie-Table.jpg"
+                alt="Table"
+                class="h-[550px] mx-auto p-4"
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="carousel-item hidden absolute inset-0 w-full h-full"
+          data-carousel-item
+        >
+          <div class="grid lg:grid-cols-2 bg-indigo-200 h-full">
+            <div class="p-20">
+              <h2 class="text-2xl font-bold uppercase text-gray-700">
+                Pro.Beyond
+              </h2>
+              <h1 class="text-6xl font-bold uppercase text-gray-700">
+                Computer Desk
+              </h1>
+              <p class="pt-8 text-2xl">Discover Comfort, Discover Home</p>
+              <button
+                class="bg-green-950 p-2 text-white font-bold mt-8 rounded-2xl px-5"
+              >
+                Shop Now
+              </button>
+            </div>
+            <div class="flex justify-center items-center p-8">
+              <img
+                src="furniture pic/computer table.jpg"
+                alt="Computer Desk"
+                class="h-[600px] mx-auto p-4"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button id="prevBtn" class="carousel-control left">‹</button>
+      <button id="nextBtn" class="carousel-control right">›</button>
+    </div>
+
+    <!-- Product, Cart, and Review Sections -->
+    <section id="products" class="p-10">
+      <h2 class="text-3xl font-bold text-indigo-700 mb-6 text-center">
+        Our Products
+      </h2>
+      <div
+        id="product-list"
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+      ></div>
+    </section>
+
+    <section id="cart" class="bg-white p-8">
+      <h2 class="text-2xl font-bold mb-4 text-indigo-700">Your Cart</h2>
+      <ul id="cart-items" class="space-y-2"></ul>
+      <div class="mt-4">
+        <p>Subtotal: <span id="subtotal">0</span> Tk</p>
+        <p>Delivery Charge: <span id="delivery">500</span> Tk</p>
+        <p>Discount (10%): <span id="discount">0</span> Tk</p>
+        <p class="font-bold">Total: <span id="total">0</span> Tk</p>
+      </div>
+    </section>
+
+    <!-- <section id="reviews" class="bg-indigo-50 p-10">
+      <h2 class="text-3xl font-bold text-indigo-700 text-center mb-6">
+        Customer Reviews
+      </h2>
+      <div id="review-slider" class="overflow-hidden w-full">
+        <div class="flex transition-transform duration-500" id="review-track">
+          <div class="min-w-full text-center">
+            "Great furniture and quick delivery!" – Sarah
+          </div>
+          <div class="min-w-full text-center">
+            "Love the modern designs. Affordable too!" – Ali
+          </div>
+          <div class="min-w-full text-center">
+            "Highly recommend this shop!" – Junaid
+          </div>
+        </div>
+      </div>
+    </section> -->
+
+    <section id="reviews" class="bg-indigo-50 p-10">
+      <h2 class="text-3xl font-bold text-indigo-700 text-center mb-6">
+        Customer Reviews
+      </h2>
+
+      <!-- Review slider -->
+      <div id="review-slider" class="overflow-hidden w-full">
+        <div class="flex transition-transform duration-500" id="review-track">
+          <!-- Will be populated by JS -->
+        </div>
+      </div>
+
+      <!-- 👇 Review form goes here -->
+      <div class="mt-10 max-w-xl mx-auto text-left">
+        <h3 class="text-xl font-bold mb-2">Write a Review</h3>
+        <input
+          id="reviewer-name"
+          class="w-full p-2 border rounded mb-2"
+          type="text"
+          placeholder="Your name"
+        />
+        <textarea
+          id="review-text"
+          class="w-full p-2 border rounded mb-2"
+          rows="3"
+          placeholder="Your review"
+        ></textarea>
+        <select id="review-rating" class="w-full p-2 border rounded mb-2">
+          <option value="">Rating</option>
+          <option value="⭐️">⭐️</option>
+          <option value="⭐️⭐️">⭐️⭐️</option>
+          <option value="⭐️⭐️⭐️">⭐️⭐️⭐️</option>
+          <option value="⭐️⭐️⭐️⭐️">⭐️⭐️⭐️⭐️</option>
+          <option value="⭐️⭐️⭐️⭐️⭐️">⭐️⭐️⭐️⭐️⭐️</option>
+        </select>
+        <button
+          id="submit-review"
+          class="bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700"
+        >
+          Submit Review
+        </button>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
+
+css
+.carousel-control {
+    position: absolute;
+    top: 0;
+    z-index: 30;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 50px;
+    background-color: rgba(255, 255, 255, 0.3);
+    font-size: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.carousel-control:hover {
+    background-color: rgba(255, 255, 255, 0.6);
+}
+
+.carousel-control.left {
+    left: 0;
+}
+
+.carousel-control.right {
+    right: 0;
+}
+
+
+
+
+js
+document.addEventListener("DOMContentLoaded", () => {
+    // Carousel Logic
+    const prevBtn = document.getElementById("prevBtn");
+    const nextBtn = document.getElementById("nextBtn");
+    const items = document.querySelectorAll(".carousel-item");
+    let current = 0;
+  
+    function show(index) {
+      items.forEach((item, i) => {
+        item.classList.toggle("hidden", i !== index);
+      });
+    }
+  
+    prevBtn.addEventListener("click", () => {
+      current = (current - 1 + items.length) % items.length;
+      show(current);
+    });
+  
+    nextBtn.addEventListener("click", () => {
+      current = (current + 1) % items.length;
+      show(current);
+    });
+  
+    show(current); // Initialize
+  
+    // Products
+    const products = [
+      { id: 1, name: "Modern Sofa", price: 40000, image: "furniture pic/sofa.jpg" },
+      { id: 2, name: "Dining Table", price: 20000, image: "furniture pic/dining-table.jpg" },
+      { id: 3, name: "Almirah", price: 25000, image: "furniture pic/almirah.jpg" },
+      { id: 4, name: "Bed", price: 15000, image: "furniture pic/bed.jpg" },
+      { id: 5, name: "Bed", price: 30000, image: "furniture pic/bed2.jpg" },
+      { id: 6, name: "Computer Table", price: 28000, image: "furniture pic/computer table.webp" },
+      { id: 7, name: "Dining Table", price: 28000, image: "furniture pic/dining2.jpg" },
+      { id: 8, name: "Kitchen Table", price: 18000, image: "furniture pic/kitchen table.jpeg" },
+      { id: 9, name: "Study Table", price: 12000, image: "furniture pic/study table.png" },
+      { id: 10, name: "Office Desk", price: 35000, image: "furniture pic/office-disk.jpg" },
+      { id: 11, name: "Swing Stand", price: 15000, image: "furniture pic/swing stand.jpg" },
+      { id: 12, name: "Chair", price: 35000, image: "furniture pic/chairr.jpg" },
+      { id: 13, name: "Book Shelf", price: 10000, image: "furniture pic/bookshelf.webp" },
+      { id: 14, name: "Computer Table", price: 22000, image: "furniture pic/computer table.jpg" },
+      { id: 15, name: "Sofa", price: 30000, image: "furniture pic/sofa.avif" },
+      { id: 16, name: "Sofa", price: 25000, image: "furniture pic/sofa pic.avif" },
+      { id: 17, name: "Cloth Hanger", price: 10000, image: "furniture pic/hanger.jpg" },
+      { id: 18, name: "Rocking Chair", price: 25000, image: "furniture pic/rocking chair.jpg" },
+    ];
+  
+    const cart = [];
+    const productList = document.getElementById("product-list");
+  
+    function renderProducts() {
+      products.forEach(p => {
+        const div = document.createElement("div");
+        div.className = "bg-white p-6 rounded-lg shadow-md";
+        div.innerHTML = `
+          <img src="${p.image}" class="w-[500px] h-[500px] object-cover rounded-lg mb-4 mx-auto" />
+          <h3 class="text-xl font-semibold">${p.name}</h3>
+          <p class="text-indigo-600">Tk ${p.price}</p>
+          <button onclick="addToCart(${p.id})" class="bg-indigo-600 text-white mt-4 px-4 py-2 rounded hover:bg-indigo-700">Add to Cart</button>
+        `;
+        productList.appendChild(div);
+      });
+    }
+  
+    window.addToCart = function (id) {
+      const product = products.find(p => p.id === id);
+      cart.push(product);
+      updateCart();
+    };
+  
+    window.removeFromCart = function (index) {
+      cart.splice(index, 1);
+      updateCart();
+    };
+  
+    function updateCart() {
+      const list = document.getElementById("cart-items");
+      list.innerHTML = "";
+      let subtotal = 0;
+  
+      cart.forEach((item, i) => {
+        subtotal += item.price;
+        const li = document.createElement("li");
+        li.className = "flex justify-between border-b pb-2";
+        li.innerHTML = `
+          <span>${item.name} - Tk ${item.price}</span>
+          <button onclick="removeFromCart(${i})" class="text-red-500 hover:underline">Remove</button>
+        `;
+        list.appendChild(li);
+      });
+  
+      const delivery = 1000;
+      const discount = subtotal * 0.1;
+      const total = subtotal + delivery - discount;
+  
+      document.getElementById("subtotal").textContent = subtotal;
+      document.getElementById("delivery").textContent = delivery;
+      document.getElementById("discount").textContent = discount.toFixed(0);
+      document.getElementById("total").textContent = total.toFixed(0);
+    }
+  
+  
+  
+  
+  
+    // Review slider
+    // const reviewTrack = document.getElementById("review-track");
+    // let reviewIndex = 0;
+    // setInterval(() => {
+    //   reviewIndex = (reviewIndex + 1) % 3;
+    //   reviewTrack.style.transform = `translateX(-${reviewIndex * 100}%)`;
+  // }, 4000);
+  
+  // Review slider logic with dynamic input
+  const reviewTrack = document.getElementById("review-track");
+  const reviews = [
+    { name: "Sarah", text: "Great furniture and quick delivery!", rating: "⭐️⭐️⭐️⭐️" },
+    { name: "Ali", text: "Love the modern designs. Affordable too!", rating: "⭐️⭐️⭐️⭐️⭐️" },
+    { name: "Junaid", text: "Highly recommend this shop!", rating: "⭐️⭐️⭐️⭐️" }
+  ];
+
+  let reviewIndex = 0;
+
+  function renderReviews() {
+    reviewTrack.innerHTML = ""; // Clear
+    reviews.forEach(r => {
+      const div = document.createElement("div");
+      div.className = "min-w-full text-center";
+      div.innerHTML = `"${r.text}" – ${r.name} <br/> <span class="text-yellow-500">${r.rating}</span>`;
+      reviewTrack.appendChild(div);
+    });
+  }
+  renderReviews();
+
+  setInterval(() => {
+    reviewIndex = (reviewIndex + 1) % reviews.length;
+    reviewTrack.style.transform = `translateX(-${reviewIndex * 100}%)`;
+  }, 4000);
+
+  // Handle new review submission
+  document.getElementById("submit-review").addEventListener("click", () => {
+    const name = document.getElementById("reviewer-name").value.trim();
+    const text = document.getElementById("review-text").value.trim();
+    const rating = document.getElementById("review-rating").value;
+
+    if (!name || !text || !rating) {
+      alert("Please fill out all fields!");
+      return;
+    }
+
+    reviews.push({ name, text, rating });
+    renderReviews();
+
+    // Reset form
+    document.getElementById("reviewer-name").value = "";
+    document.getElementById("review-text").value = "";
+    document.getElementById("review-rating").value = "";
+  });
+
+  
+    renderProducts();
+  });
+  
+  
